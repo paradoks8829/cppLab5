@@ -14,7 +14,8 @@
 
 ### Тестирование
 
-
+<img width="988" height="119" alt="image" src="https://github.com/user-attachments/assets/0d7f681c-c0db-4942-9521-6350fcf731df" />
+<img width="994" height="113" alt="image" src="https://github.com/user-attachments/assets/d3b33e8c-373a-4e1e-9aba-91a87139078e" />
 
 # Задание 2
 
@@ -32,7 +33,8 @@
 
 ### Тестирование
 
-
+<img width="1368" height="451" alt="image" src="https://github.com/user-attachments/assets/9d2cd32c-5f6e-4ffe-a65d-4ee1ab7ca6f5" />
+<img width="1360" height="448" alt="image" src="https://github.com/user-attachments/assets/247ca22e-cc6b-4381-ae92-b17673ea83ff" />
 
 # Задание 3
 
@@ -50,7 +52,7 @@
 
 ### Тестирование
 
-
+<img width="624" height="284" alt="image" src="https://github.com/user-attachments/assets/dd86c3ca-f1d1-40ff-a4ca-fa5a2cb2ce04" />
 
 # Задание 4
 
@@ -66,7 +68,11 @@
 
 ### Тестирование
 
+<img width="674" height="711" alt="image" src="https://github.com/user-attachments/assets/ace49bf5-86fe-4b01-a9bb-3a7bbce7c5c9" />
+<img width="302" height="374" alt="image" src="https://github.com/user-attachments/assets/4e4e3f1c-f715-4b72-b632-0e53fcbb94e2" />
 
+<img width="666" height="702" alt="image" src="https://github.com/user-attachments/assets/69b2c623-6a81-4550-aec5-bcec47df23d5" />
+<img width="309" height="351" alt="image" src="https://github.com/user-attachments/assets/448d69af-025c-4ea8-b456-f67fe3db2927" />
 
 # Задание 5
 
@@ -82,7 +88,8 @@
 
 ### Тестирование
 
-
+<img width="931" height="220" alt="image" src="https://github.com/user-attachments/assets/1dced211-f25b-45d7-9841-63ab2e70af6f" />
+<img width="924" height="223" alt="image" src="https://github.com/user-attachments/assets/bde3de1c-7f93-475a-890a-cd9bf75b7ab3" />
 
 # Задание 6
 
@@ -99,4 +106,18 @@
 
 ### Тестирование
 
+<img width="806" height="336" alt="image" src="https://github.com/user-attachments/assets/3ffc8a7c-06e9-4c9e-915b-10c857a3cd98" />
 
+<img width="1171" height="119" alt="image" src="https://github.com/user-attachments/assets/b970ec3b-9bec-4c91-a260-5ec810713a7b" />
+<img width="706" height="124" alt="image" src="https://github.com/user-attachments/assets/8116ebd7-d316-45fa-ba0f-64a9ba032585" />
+
+<img width="1197" height="106" alt="image" src="https://github.com/user-attachments/assets/a9142d31-e04b-45f4-89a5-7c32732573ac" />
+<img width="826" height="127" alt="image" src="https://github.com/user-attachments/assets/88cdef07-420b-476f-b18f-19315adf0ff0" />
+
+<img width="1182" height="108" alt="image" src="https://github.com/user-attachments/assets/2d11f5d9-65dc-4952-99c0-d2d60e9cb199" />
+<img width="443" height="140" alt="image" src="https://github.com/user-attachments/assets/bc11393a-bacc-4bb1-82aa-bf68409054e9" />
+
+# интерфейс
+
+<img width="1350" height="298" alt="image" src="https://github.com/user-attachments/assets/bc593c2c-f6a8-4005-bcfd-9e3445d79406" />
+<img width="1374" height="301" alt="image" src="https://github.com/user-attachments/assets/d832e6fa-1337-4857-977e-aa98f69f3212" />
